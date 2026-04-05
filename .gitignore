@@ -1,0 +1,23 @@
+# API Keys and Secrets
+.env
+
+# Python Virtual Environment
+venv/
+myenv/
+env/
+
+# Python Caches
+__pycache__/
+*.pyc
+
+# Local Vector Database 
+# (Optional: Usually we don't upload the index to GitHub, 
+# let the user run ingest.py themselves)
+data/vector_store/faiss_index/
+
+# OS related
+.DS_Store
+Thumbs.db
+
+# Streamlit
+.streamlit/config.toml
